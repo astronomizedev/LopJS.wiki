@@ -1,1 +1,1 @@
-Welcome to the LopJS wiki!
+Head to the documentation here: https://github.com/astronomizedev/LopJS/wiki/Documentation!
