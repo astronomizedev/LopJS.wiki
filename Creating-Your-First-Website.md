@@ -28,7 +28,7 @@ Now, we can add some objects, for example, a header.
 }
 ```
 
-`type` is the type of element the object is, in this case it's `h1`, and `text` is the text of the object, which is `Hello, World!` for me.
+`type` is the type of element the object is(see [Object Type Names](https://github.com/astronomizedev/LopJS/wiki/Object-Type-Names) for a list of types, and the HTML equivalents), in this case it's `h1`, and `text` is the text of the object, which is `Hello, World!` for me.
 
 Lets say I would like to add a font to the header, I can do that by importing css. I am just using [Google Fonts](fonts.google.com), and I am simply going to import the font by adding an object into `imports`.
 ```json
